@@ -1,0 +1,24 @@
+@model LibraryManagement.ViewModels.LibraryBranches.LibraryBranchDetailsViewModel
+<h2>Branch Details</h2>
+
+<dl class="row">
+    <dt class="col-sm-3">Branch</dt>
+    <dd class="col-sm-9">@Model.BranchName</dd>
+</dl>
+
+@if (Model.Books?.Any() == true)
+{
+    <h5>Recent Copies</h5>
+    <ul>
+        @foreach (var c in Model.Books)
+        {
+            <li>
+                <a asp-controller="Book" asp-action="Details" asp-route-id="@c.BookId">@c.Title</a>
+                <span class="text-muted">(@c.Barcode)</span>
+            </li>
+        }
+    </ul>
+}
+
+<a asp-action="Edit" asp-route-id="@Model.LibraryBranchId" class="btn btn-primary">Edit</a>
+<a asp-action="Index" class="btn btn-secondary">Back</a>

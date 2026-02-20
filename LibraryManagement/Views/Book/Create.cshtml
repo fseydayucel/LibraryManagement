@@ -1,0 +1,5 @@
+@model LibraryManagement.ViewModels.Books.BookFormViewModel
+<h2>@ViewContext.RouteData.Values["action"] Book</h2>
+<form method="post" asp-action="@ViewContext.RouteData.Values["action"]">
+    <partial name="_Form" model="Model" />
+</form>

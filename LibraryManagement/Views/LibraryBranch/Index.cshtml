@@ -1,0 +1,31 @@
+@model IEnumerable<LibraryManagement.ViewModels.LibraryBranches.LibraryBranchListItemViewModel>
+
+<h2>Library Branches</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">New Branch</a>
+</p>
+
+<table class="table table-striped align-middle">
+    <thead>
+        <tr>
+            <th>Branch</th>
+            <th>Copies</th>
+            <th style="width: 280px;"></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var b in Model)
+        {
+            <tr>
+                <td>@b.BranchName</td>
+                <td>@b.CopiesCount</td>
+                <td class="text-end">
+                    <a asp-action="Details" asp-route-id="@b.LibraryBranchId" class="btn btn-sm btn-outline-secondary">Details</a>
+                    <a asp-action="Edit" asp-route-id="@b.LibraryBranchId" class="btn btn-sm btn-outline-primary">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@b.LibraryBranchId" class="btn btn-sm btn-outline-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

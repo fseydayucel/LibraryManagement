@@ -1,0 +1,15 @@
+@model LibraryManagement.ViewModels.Categories.CategoryDetailsViewModel
+<h2 class="text-danger">Delete Category</h2>
+<div class="alert alert-warning">This cannot be undone.</div>
+
+<dl class="row">
+    <dt class="col-sm-3">Name</dt>
+    <dd class="col-sm-9">@Model.Name</dd>
+</dl>
+
+<form method="post" asp-action="Delete">
+    @Html.AntiForgeryToken()
+    <input type="hidden" name="id" value="@Model.CategoryId" />
+    <button type="submit" class="btn btn-danger">Delete</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

@@ -1,0 +1,25 @@
+@model LibraryManagement.ViewModels.Authors.AuthorDetailsViewModel
+
+<h2>Author Details</h2>
+
+<dl class="row">
+    <dt class="col-sm-3">Name</dt>
+    <dd class="col-sm-9">@Model.Name</dd>
+</dl>
+
+@if (Model.Books?.Any() == true)
+{
+    <h5>Books by this Author</h5>
+    <ul>
+        @foreach (var b in Model.Books)
+        {
+            <li>
+                <a asp-controller="Book" asp-action="Details" asp-route-id="@b.BookId">@b.Title</a>
+                <span class="text-muted">(@b.Barcode)</span>
+            </li>
+        }
+    </ul>
+}
+
+<a asp-action="Edit" asp-route-id="@Model.AuthorId" class="btn btn-primary">Edit</a>
+<a asp-action="Index" class="btn btn-secondary">Back</a>

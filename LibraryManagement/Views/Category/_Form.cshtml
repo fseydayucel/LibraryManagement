@@ -1,0 +1,19 @@
+﻿@model LibraryManagement.ViewModels.Categories.CategoryFormViewModel
+@Html.AntiForgeryToken()
+@if (Model.CategoryId.HasValue)
+{
+    <input type="hidden" asp-for="CategoryId" />
+}
+
+<div class="mb-3">
+    <label asp-for="Name" class="form-label"></label>
+    <input asp-for="Name" class="form-control" />
+    <span asp-validation-for="Name" class="text-danger"></span>
+</div>
+
+<button type="submit" class="btn btn-primary">Save</button>
+<a asp-action="Index" class="btn btn-secondary">Cancel</a>
+
+@section Scripts {
+<partial name="_ValidationScriptsPartial" />
+ }

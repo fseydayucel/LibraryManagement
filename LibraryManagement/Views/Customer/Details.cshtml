@@ -1,0 +1,39 @@
+@model LibraryManagement.ViewModels.Customers.CustomerDetailsViewModel
+<h2>Customer Details</h2>
+
+<dl class="row">
+    <dt class="col-sm-3">Name</dt>
+    <dd class="col-sm-9">@Model.Name</dd>
+
+    <dt class="col-sm-3">Card #</dt>
+    <dd class="col-sm-9">@Model.CardNumber</dd>
+
+    <dt class="col-sm-3">Email</dt>
+    <dd class="col-sm-9">@Model.Email</dd>
+
+    <dt class="col-sm-3">Phone</dt>
+    <dd class="col-sm-9">@Model.Phone</dd>
+</dl>
+
+@if (Model.RecentLoans?.Any() == true)
+{
+    <h5>Recent Loans</h5>
+    <table class="table table-sm">
+        <thead><tr><th>Title</th><th>Barcode</th><th>Loaned</th><th>Due</th><th>Returned</th></tr></thead>
+        <tbody>
+            @foreach (var l in Model.RecentLoans)
+            {
+                <tr>
+                    <td><a asp-controller="Book" asp-action="Details" asp-route-id="@l.LoanId">@l.Title</a></td>
+                    <td>@l.Barcode</td>
+                    <td>@l.LoanedAtUtc</td>
+                    <td>@l.DueAtUtc</td>
+                    <td>@(l.ReturnedAtUtc?.ToString("u") ?? "-")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<a asp-action="Edit" asp-route-id="@Model.CustomerId" class="btn btn-primary">Edit</a>
+<a asp-action="Index" class="btn btn-secondary">Back</a>

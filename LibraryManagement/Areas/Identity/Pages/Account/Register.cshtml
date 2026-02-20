@@ -1,0 +1,105 @@
+﻿@page
+@model RegisterModel
+@{
+    ViewData["Title"] = "Register";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-6 col-md-8">
+            <div class="card shadow-lg border-0">
+                <div class="card-header text-center">
+                    <h1 class="h3 my-2">
+                        <i class="bi bi-person-plus me-2"></i> Create your account
+                    </h1>
+                </div>
+
+                <div class="card-body p-4 p-md-5">
+                    <div class="text-center mb-3">
+                        <p class="text-muted mb-0">Manage books, members, loans, and branches effortlessly.</p>
+                    </div>
+
+                    <form id="registerForm" asp-route-returnUrl="@Model.ReturnUrl" method="post">
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3" role="alert"></div>
+
+                        <div class="form-floating mb-3">
+                            <input asp-for="Input.Email" class="form-control" autocomplete="username" aria-required="true" placeholder="name@example.com" />
+                            <label asp-for="Input.Email">Email</label>
+                            <span asp-validation-for="Input.Email" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-floating mb-3">
+                            <input asp-for="Input.Password" class="form-control" autocomplete="new-password" aria-required="true" placeholder="password" />
+                            <label asp-for="Input.Password">Password</label>
+                            <span asp-validation-for="Input.Password" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-floating mb-4">
+                            <input asp-for="Input.ConfirmPassword" class="form-control" autocomplete="new-password" aria-required="true" placeholder="password" />
+                            <label asp-for="Input.ConfirmPassword">Confirm Password</label>
+                            <span asp-validation-for="Input.ConfirmPassword" class="text-danger"></span>
+                        </div>
+
+                        <button id="registerSubmit" type="submit" class="w-100 btn btn-primary btn-lg">
+                            <i class="bi bi-person-check me-1"></i> Register
+                        </button>
+                    </form>
+
+                    <hr class="my-4" />
+
+                    <section aria-labelledby="externalLoginsTitle">
+                        <h2 id="externalLoginsTitle" class="h6 text-muted text-center mb-3">Or continue with</h2>
+
+                        @{
+                            if ((Model.ExternalLogins?.Count ?? 0) == 0)
+                            {
+                                <div class="alert alert-info mb-0">
+                                    No external authentication services are configured.
+                                </div>
+                            }
+                            else
+                            {
+                                <form id="external-account" asp-page="./ExternalLogin" asp-route-returnUrl="@Model.ReturnUrl" method="post" class="mt-2">
+                                    <div class="d-grid gap-2">
+                                        @foreach (var provider in Model.ExternalLogins!)
+                                        {
+                                            var btnClass = provider.Name switch
+                                            {
+                                                "Google" => "btn-danger",      // red accent
+                                                "Microsoft" => "btn-secondary",
+                                                "Facebook" => "btn-info",
+                                                "Twitter" or "X" => "btn-dark", // falls back to Bootstrap's dark
+                                                _ => "btn-secondary"
+                                            };
+
+                                            <button type="submit"
+                                                    class="btn @btnClass"
+                                                    name="provider"
+                                                    value="@provider.Name"
+                                                    title="Sign in with @provider.DisplayName">
+                                                Continue with @provider.DisplayName
+                                            </button>
+                                        }
+                                    </div>
+                                </form>
+                            }
+                        }
+                    </section>
+
+                    <div class="text-center mt-4">
+                        <span class="text-muted">Already have an account?</span>
+                        <a asp-area="Identity" asp-page="/Account/Login" class="ms-1">Sign in</a>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-center text-muted mt-3 mb-0" style="font-size: .9rem;">
+                By creating an account, you agree to our terms and policies.
+            </p>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

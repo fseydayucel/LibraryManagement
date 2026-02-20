@@ -1,0 +1,35 @@
+@model LibraryManagement.ViewModels.Books.BookDetailsViewModel
+<h2>@ViewContext.RouteData.Values["action"] Book</h2>
+<dl class="row">
+    <dt class="col-sm-3">Title</dt>
+    <dd class="col-sm-9">@Model.Title</dd>
+    <dt class="col-sm-3">Authors</dt>
+    <dd class="col-sm-9">@string.Join(", ", Model.Authors.Select(a => a.AuthorName))</dd>
+    <dt class="col-sm-3">ISBN</dt>
+    <dd class="col-sm-9">@Model.ISBN</dd>
+    <dt class="col-sm-3">Category</dt>
+    <dd class="col-sm-9">@Model.CategoryName</dd>
+    <dt class="col-sm-3">Barcode</dt>
+    <dd class="col-sm-9">@Model.Barcode</dd>
+    <dt class="col-sm-3">Branch</dt>
+    <dd class="col-sm-9">@Model.BranchName</dd>
+    <dt class="col-sm-3">Shelf</dt>
+    <dd class="col-sm-9">@Model.ShelfLocation</dd>
+    <dt class="col-sm-3">Status</dt>
+    <dd class="col-sm-9">@Model.Status</dd>
+</dl>
+
+@if (ViewContext.RouteData.Values["action"]?.ToString() == "Delete")
+{
+    <form method="post" asp-action="Delete">
+        @Html.AntiForgeryToken()
+        <input type="hidden" name="id" value="@Model.BookId" />
+        <button class="btn btn-danger">Delete</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+    </form>
+}
+else
+{
+    <a asp-action="Edit" asp-route-id="@Model.BookId" class="btn btn-primary">Edit</a>
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
+}

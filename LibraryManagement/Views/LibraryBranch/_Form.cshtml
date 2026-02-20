@@ -1,0 +1,19 @@
+﻿@model LibraryManagement.ViewModels.LibraryBranches.LibraryBranchFormViewModel
+@Html.AntiForgeryToken()
+@if (Model.LibraryBranchId.HasValue)
+{
+    <input type="hidden" asp-for="LibraryBranchId" />
+}
+
+<div class="mb-3">
+    <label asp-for="BranchName" class="form-label"></label>
+    <input asp-for="BranchName" class="form-control" />
+    <span asp-validation-for="BranchName" class="text-danger"></span>
+</div>
+
+<button type="submit" class="btn btn-primary">Save</button>
+<a asp-action="Index" class="btn btn-secondary">Cancel</a>
+
+@section Scripts {
+<partial name="_ValidationScriptsPartial" />
+ }

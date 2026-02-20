@@ -1,0 +1,300 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E18B406-BBC2-317B-06FE-6B594E3EB7CF}|..\\LibraryManagement.IntegrationTests\\LibraryManagement.IntegrationTests.csproj|c:\\users\\fseyd\\onedrive\\desktop\\csci_6809\\projects\\finalproject\\librarymanagement.integrationtests\\booksapitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E18B406-BBC2-317B-06FE-6B594E3EB7CF}|..\\LibraryManagement.IntegrationTests\\LibraryManagement.IntegrationTests.csproj|c:\\users\\fseyd\\onedrive\\desktop\\csci_6809\\projects\\finalproject\\librarymanagement.integrationtests\\customwebapplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|c:\\users\\fseyd\\onedrive\\desktop\\csci_6809\\projects\\finalproject\\librarymanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEE3ADAC-5C51-EA8D-1502-4A1B10E3A1F9}|..\\LibraryManagement.UnitTests\\LibraryManagement.UnitTests.csproj|c:\\users\\fseyd\\onedrive\\desktop\\csci_6809\\projects\\finalproject\\librarymanagement.unittests\\bookscontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEE3ADAC-5C51-EA8D-1502-4A1B10E3A1F9}|..\\LibraryManagement.UnitTests\\LibraryManagement.UnitTests.csproj|c:\\users\\fseyd\\onedrive\\desktop\\csci_6809\\projects\\finalproject\\librarymanagement.unittests\\loanscontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|c:\\users\\fseyd\\onedrive\\desktop\\csci_6809\\projects\\finalproject\\librarymanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|c:\\users\\fseyd\\onedrive\\desktop\\csci_6809\\projects\\finalproject\\librarymanagement\\middleware\\apikeymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|solutionrelative:middleware\\apikeymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|c:\\users\\fseyd\\onedrive\\desktop\\csci_6809\\projects\\finalproject\\librarymanagement\\controllers\\api\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|solutionrelative:controllers\\api\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|c:\\users\\fseyd\\onedrive\\desktop\\csci_6809\\projects\\finalproject\\librarymanagement\\controllers\\api\\loanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|solutionrelative:controllers\\api\\loanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|c:\\users\\fseyd\\onedrive\\desktop\\csci_6809\\projects\\finalproject\\librarymanagement\\controllers\\api\\librarybranchescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|solutionrelative:controllers\\api\\librarybranchescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|c:\\users\\fseyd\\onedrive\\desktop\\csci_6809\\projects\\finalproject\\librarymanagement\\controllers\\api\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|solutionrelative:controllers\\api\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|c:\\users\\fseyd\\onedrive\\desktop\\csci_6809\\projects\\finalproject\\librarymanagement\\controllers\\api\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|solutionrelative:controllers\\api\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|c:\\users\\fseyd\\onedrive\\desktop\\csci_6809\\projects\\finalproject\\librarymanagement\\controllers\\api\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|solutionrelative:controllers\\api\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E18B406-BBC2-317B-06FE-6B594E3EB7CF}|..\\LibraryManagement.IntegrationTests\\LibraryManagement.IntegrationTests.csproj|c:\\users\\fseyd\\onedrive\\desktop\\csci_6809\\projects\\finalproject\\librarymanagement.integrationtests\\loansapitests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|c:\\users\\fseyd\\onedrive\\desktop\\csci_6809\\projects\\finalproject\\librarymanagement\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|solutionrelative:controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|c:\\users\\fseyd\\onedrive\\desktop\\csci_6809\\projects\\finalproject\\librarymanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|c:\\users\\fseyd\\onedrive\\desktop\\csci_6809\\projects\\finalproject\\librarymanagement\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5249F780-3F6D-0704-DBC0-BE088973AFD9}|LibraryManagement.csproj|solutionrelative:controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T20:40:44.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApiKeyMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Middleware\\ApiKeyMiddleware.cs",
+              "RelativeDocumentMoniker": "Middleware\\ApiKeyMiddleware.cs",
+              "ToolTip": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Middleware\\ApiKeyMiddleware.cs",
+              "RelativeToolTip": "Middleware\\ApiKeyMiddleware.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T20:03:17.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoansController.cs",
+              "DocumentMoniker": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Controllers\\Api\\LoansController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Api\\LoansController.cs",
+              "ToolTip": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Controllers\\Api\\LoansController.cs",
+              "RelativeToolTip": "Controllers\\Api\\LoansController.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAwwK4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:05:17.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LibraryBranchesController.cs",
+              "DocumentMoniker": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Controllers\\Api\\LibraryBranchesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Api\\LibraryBranchesController.cs",
+              "ToolTip": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Controllers\\Api\\LibraryBranchesController.cs",
+              "RelativeToolTip": "Controllers\\Api\\LibraryBranchesController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:05:14.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Controllers\\Api\\CustomersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Api\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Controllers\\Api\\CustomersController.cs",
+              "RelativeToolTip": "Controllers\\Api\\CustomersController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:05:12.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Controllers\\Api\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Api\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Controllers\\Api\\CategoriesController.cs",
+              "RelativeToolTip": "Controllers\\Api\\CategoriesController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:05:08.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Controllers\\Api\\BooksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Api\\BooksController.cs",
+              "ToolTip": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Controllers\\Api\\BooksController.cs",
+              "RelativeToolTip": "Controllers\\Api\\BooksController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:05:03.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthorController.cs",
+              "DocumentMoniker": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Controllers\\Api\\AuthorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Api\\AuthorController.cs",
+              "ToolTip": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Controllers\\Api\\AuthorController.cs",
+              "RelativeToolTip": "Controllers\\Api\\AuthorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:04:59.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoansControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement.UnitTests\\LoansControllerTests.cs",
+              "RelativeDocumentMoniker": "..\\LibraryManagement.UnitTests\\LoansControllerTests.cs",
+              "ToolTip": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement.UnitTests\\LoansControllerTests.cs",
+              "RelativeToolTip": "..\\LibraryManagement.UnitTests\\LoansControllerTests.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:04:13.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BooksControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement.UnitTests\\BooksControllerTests.cs",
+              "RelativeDocumentMoniker": "..\\LibraryManagement.UnitTests\\BooksControllerTests.cs",
+              "ToolTip": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement.UnitTests\\BooksControllerTests.cs",
+              "RelativeToolTip": "..\\LibraryManagement.UnitTests\\BooksControllerTests.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T04:03:45.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoanController.cs",
+              "DocumentMoniker": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Controllers\\LoanController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoanController.cs",
+              "ToolTip": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Controllers\\LoanController.cs",
+              "RelativeToolTip": "Controllers\\LoanController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwB0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:48:52.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAC8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T03:33:43.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:33:19.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoansApiTests.cs",
+              "DocumentMoniker": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement.IntegrationTests\\LoansApiTests.cs",
+              "RelativeDocumentMoniker": "..\\LibraryManagement.IntegrationTests\\LoansApiTests.cs",
+              "ToolTip": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement.IntegrationTests\\LoansApiTests.cs",
+              "RelativeToolTip": "..\\LibraryManagement.IntegrationTests\\LoansApiTests.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T22:05:17.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BooksApiTests.cs",
+              "DocumentMoniker": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement.IntegrationTests\\BooksApiTests.cs",
+              "RelativeDocumentMoniker": "..\\LibraryManagement.IntegrationTests\\BooksApiTests.cs",
+              "ToolTip": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement.IntegrationTests\\BooksApiTests.cs",
+              "RelativeToolTip": "..\\LibraryManagement.IntegrationTests\\BooksApiTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T21:53:36.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomWebApplicationFactory.cs",
+              "DocumentMoniker": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement.IntegrationTests\\CustomWebApplicationFactory.cs",
+              "RelativeDocumentMoniker": "..\\LibraryManagement.IntegrationTests\\CustomWebApplicationFactory.cs",
+              "ToolTip": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement.IntegrationTests\\CustomWebApplicationFactory.cs",
+              "RelativeToolTip": "..\\LibraryManagement.IntegrationTests\\CustomWebApplicationFactory.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T21:53:13.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\fseyd\\OneDrive\\Desktop\\CSCI_6809\\Projects\\FinalProject\\LibraryManagement\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAIAwwFUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T20:10:27.555Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

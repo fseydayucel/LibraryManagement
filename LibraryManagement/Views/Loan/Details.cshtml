@@ -1,0 +1,25 @@
+@model LibraryManagement.ViewModels.Loans.LoanDetailsViewModel
+<h2>Loan Details</h2>
+<dl class="row">
+    <dt class="col-sm-3">Title</dt>
+    <dd class="col-sm-9">@Model.Title</dd>
+    <dt class="col-sm-3">Barcode</dt>
+    <dd class="col-sm-9">@Model.Barcode</dd>
+    <dt class="col-sm-3">Member</dt>
+    <dd class="col-sm-9">@Model.CustomerName</dd>
+    <dt class="col-sm-3">Loaned</dt>
+    <dd class="col-sm-9">@Model.LoanedAtUtc</dd>
+    <dt class="col-sm-3">Due</dt>
+    <dd class="col-sm-9">@Model.DueAtUtc</dd>
+    <dt class="col-sm-3">Returned</dt>
+    <dd class="col-sm-9">@Model.ReturnedAtUtc?.ToString("u") ?? "-"</dd>
+</dl>
+@if (!Model.ReturnedAtUtc.HasValue)
+{
+    <form asp-action="Renew" asp-route-id="@Model.LoanId" method="post" class="d-inline">
+        @Html.AntiForgeryToken()
+        <button class="btn btn-outline-primary" type="submit">Renew +14d</button>
+    </form>
+    <a asp-action="Return" asp-route-id="@Model.LoanId" class="btn btn-success">Return</a>
+}
+<a asp-action="Index" class="btn btn-secondary">Back</a>

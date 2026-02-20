@@ -1,0 +1,189 @@
+/* Reset some defaults */
+body {
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #f8fafc 0%, #eef3f7 100%);
+    min-height: 100vh;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #343a40 !important;
+    padding: 0.75rem 1rem;
+}
+.navbar-brand, .navbar-nav .nav-link {
+    color: #f8f9fa !important;
+}
+.navbar-nav .nav-link:hover {
+    color: #ffc107 !important;
+}
+
+/* Page header */
+h1, h2, h3 {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #212529;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background-color 0.2s ease-in-out;
+}
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #004085;
+}
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+.btn-danger:hover {
+    background-color: #bd2130;
+    border-color: #a71d2a;
+}
+
+/* Tables */
+.table {
+    border-radius: 6px;
+    overflow: hidden;
+}
+.table th {
+    background-color: #343a40;
+    color: #fff;
+    font-weight: 600;
+}
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #f2f2f2;
+}
+.table td, .table th {
+    padding: 0.75rem;
+    vertical-align: middle;
+}
+
+/* Form styling */
+form label {
+    font-weight: 500;
+}
+form .form-control {
+    border-radius: 6px;
+    box-shadow: none;
+    border: 1px solid #ced4da;
+    transition: border-color 0.2s ease-in-out;
+}
+form .form-control:focus {
+    border-color: #80bdff;
+    outline: none;
+}
+
+/* Cards */
+.card {
+    border-radius: 1rem;
+    transition: all 0.25s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 1.5rem;
+}
+.card-header {
+    background-color: #007bff;
+    color: #fff;
+    font-weight: 600;
+}
+.card-body {
+    background-color: #fff;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* Footer */
+footer {
+    margin-top: 2rem;
+    padding: 1rem;
+    background-color: #343a40;
+    color: #f8f9fa;
+    text-align: center;
+    font-size: 0.9rem;
+    position: relative !important;
+}
+
+/* Base button style */
+.btn {
+    display: inline-block;
+    font-weight: 500;
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    border: none;
+}
+
+/* Primary (Teal) */
+.btn-primary {
+    background-color: #20c997;
+    color: #fff !important;
+}
+.btn-primary:hover {
+    background-color: #17a589;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+}
+
+/* Secondary (Slate Gray) */
+.btn-secondary {
+    background-color: #6c757d;
+    color: #fff !important;
+}
+.btn-secondary:hover {
+    background-color: #565e64;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+}
+
+/* Danger (Coral Red) */
+.btn-danger {
+    background-color: #ff5c5c;
+    color: #fff !important;
+}
+.btn-danger:hover {
+    background-color: #e14e4e;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+}
+
+/* Success (Emerald Green) */
+.btn-success {
+    background-color: #28a745;
+    color: #fff !important;
+}
+.btn-success:hover {
+    background-color: #218838;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+}
+
+/* Info (Indigo) */
+.btn-info {
+    background-color: #6f42c1;
+    color: #fff !important;
+}
+.btn-info:hover {
+    background-color: #5936a2;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+}
+
+.text-primary {
+    color: #353c42 !important;
+}

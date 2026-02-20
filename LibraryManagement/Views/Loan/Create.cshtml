@@ -1,0 +1,33 @@
+@model LibraryManagement.ViewModels.Loans.LoanFormViewModel
+<h2>Loan a Book</h2>
+<form method="post" asp-action="Create">
+    @Html.AntiForgeryToken()
+
+    <div class="mb-3">
+        <label asp-for="CustomerId" class="form-label"></label>
+        <select asp-for="CustomerId" class="form-select" asp-items="Model.Customers">
+            <option value="">-- Select Member --</option>
+        </select>
+        <span asp-validation-for="CustomerId" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="BookId" class="form-label"></label>
+        <select asp-for="BookId" class="form-select" asp-items="Model.AvailableBooks">
+            <option value="">-- Select Copy --</option>
+        </select>
+        <span asp-validation-for="BookId" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="DueAtUtc" class="form-label"></label>
+        <input asp-for="DueAtUtc" type="datetime-local" class="form-control" />
+        <span asp-validation-for="DueAtUtc" class="text-danger"></span>
+    </div>
+
+    <button class="btn btn-primary">Issue Loan</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+    @section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+ }
+</form>

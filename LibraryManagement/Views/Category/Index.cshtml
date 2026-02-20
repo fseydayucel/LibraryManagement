@@ -1,0 +1,29 @@
+@model IEnumerable<LibraryManagement.ViewModels.Categories.CategoryListItemViewModel>
+
+<h2>Categories</h2>
+
+<p><a asp-action="Create" class="btn btn-primary">New Category</a></p>
+
+<table class="table table-striped align-middle">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Books</th>
+            <th style="width:280px;"></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var c in Model)
+        {
+            <tr>
+                <td>@c.Name</td>
+                <td>@c.BooksCount</td>
+                <td class="text-end">
+                    <a asp-action="Details" asp-route-id="@c.CategoryId" class="btn btn-sm btn-outline-secondary">Details</a>
+                    <a asp-action="Edit" asp-route-id="@c.CategoryId" class="btn btn-sm btn-outline-primary">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@c.CategoryId" class="btn btn-sm btn-outline-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

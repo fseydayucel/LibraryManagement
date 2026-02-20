@@ -1,0 +1,69 @@
+﻿@model LibraryManagement.ViewModels.Books.BookFormViewModel
+@Html.AntiForgeryToken()
+@if (Model.BookId.HasValue)
+{
+    <input type="hidden" asp-for="BookId" />
+}
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="mb-3">
+            <label asp-for="Title" class="form-label"></label>
+            <input asp-for="Title" class="form-control" />
+            <span asp-validation-for="Title" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="ISBN" class="form-label"></label>
+            <input asp-for="ISBN" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label asp-for="PublicationYear" class="form-label"></label>
+            <input asp-for="PublicationYear" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label asp-for="CategoryId" class="form-label"></label>
+            <select asp-for="CategoryId" class="form-select" asp-items="Model.Categories">
+                <option value="">-- None --</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label asp-for="SelectedAuthorIds" class="form-label"></label>
+            <select asp-for="SelectedAuthorIds" class="form-select" asp-items="Model.Authors" multiple></select>
+            <span class="form-text">Hold Ctrl/Cmd to select multiple.</span>
+            <span asp-validation-for="SelectedAuthorIds" class="text-danger"></span>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="mb-3">
+            <label asp-for="Barcode" class="form-label"></label>
+            <input asp-for="Barcode" class="form-control" />
+            <span asp-validation-for="Barcode" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="LibraryBranchId" class="form-label"></label>
+            <select asp-for="LibraryBranchId" class="form-select" asp-items="Model.Branches">
+                <option value="">-- Select Branch --</option>
+            </select>
+            <span asp-validation-for="LibraryBranchId" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="ShelfLocation" class="form-label"></label>
+            <input asp-for="ShelfLocation" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label asp-for="Status" class="form-label"></label>
+            <select asp-for="Status" class="form-select">
+                @foreach (var val in Enum.GetValues(typeof(LibraryManagement.Models.CopyStatus)))
+                {
+                    <option value="@val">@val</option>
+                }
+            </select>
+        </div>
+    </div>
+</div>
+
+<button class="btn btn-primary">Save</button>
+<a asp-action="Index" class="btn btn-secondary">Cancel</a>
+@section Scripts {
+<partial name="_ValidationScriptsPartial" />
+ }

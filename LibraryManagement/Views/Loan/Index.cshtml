@@ -1,0 +1,40 @@
+@model IEnumerable<LibraryManagement.ViewModels.Loans.LoanListItemViewModel>
+<h2>Loans</h2>
+<p><a asp-action="Create" class="btn btn-primary">Loan a Book</a></p>
+<table class="table table-striped align-middle">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Barcode</th>
+            <th>Member</th>
+            <th>Loaned</th>
+            <th>Due</th>
+            <th>Status</th>
+            <th style="width:330px;"></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var l in Model)
+        {
+            <tr>
+                <td>@l.Title</td>
+                <td>@l.Barcode</td>
+                <td>@l.CustomerName</td>
+                <td>@l.LoanedAtUtc</td>
+                <td>@l.DueAtUtc</td>
+                <td>@(l.IsReturned ? "Returned" : "Active")</td>
+                <td class="text-end">
+                    <a asp-action="Details" asp-route-id="@l.LoanId" class="btn btn-sm btn-outline-secondary">Details</a>
+                    @if (!l.IsReturned)
+                    {
+                        <form asp-action="Renew" asp-route-id="@l.LoanId" method="post" class="d-inline">
+                            @Html.AntiForgeryToken()
+                            <button class="btn btn-sm btn-outline-primary" type="submit">Renew +14d</button>
+                        </form>
+                        <a asp-action="Return" asp-route-id="@l.LoanId" class="btn btn-sm btn-outline-success">Return</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
